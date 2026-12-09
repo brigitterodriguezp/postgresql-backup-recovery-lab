@@ -4,3 +4,6 @@
 *.csv text eol=lf
 *.md  text eol=lf
 *.ps1 text eol=crlf
+evidence/** text eol=lf
+*.yml text eol=lf
+*.example text eol=lf
