@@ -1,0 +1,23 @@
+pg_restore: connecting to database for restore
+pg_restore: executing SELECT pg_catalog.set_config('search_path', '', false);
+pg_restore: creating TABLE "public.inventario"
+pg_restore: creating TABLE "public.productos"
+pg_restore: creating TABLE "public.sucursales"
+pg_restore: creating TABLE "public.ventas"
+pg_restore: creating SEQUENCE "public.ventas_venta_id_seq"
+pg_restore: processing data for table "public.inventario"
+pg_restore: processing data for table "public.productos"
+pg_restore: processing data for table "public.sucursales"
+pg_restore: processing data for table "public.ventas"
+pg_restore: executing SEQUENCE SET ventas_venta_id_seq
+pg_restore: creating CONSTRAINT "public.inventario inventario_pkey"
+pg_restore: creating CONSTRAINT "public.productos productos_pkey"
+pg_restore: creating CONSTRAINT "public.productos productos_sku_key"
+pg_restore: creating CONSTRAINT "public.sucursales sucursales_nombre_key"
+pg_restore: creating CONSTRAINT "public.sucursales sucursales_pkey"
+pg_restore: creating CONSTRAINT "public.ventas ventas_pkey"
+pg_restore: creating INDEX "public.ventas_sucursal_id_vendido_en_idx"
+pg_restore: creating FK CONSTRAINT "public.inventario inventario_producto_id_fkey"
+pg_restore: creating FK CONSTRAINT "public.inventario inventario_sucursal_id_fkey"
+pg_restore: creating FK CONSTRAINT "public.ventas ventas_producto_id_fkey"
+pg_restore: creating FK CONSTRAINT "public.ventas ventas_sucursal_id_fkey"

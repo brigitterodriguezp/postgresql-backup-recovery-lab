@@ -1,0 +1,7 @@
+ sucursal_id |     nombre      | ventas | total_vendido |              huella              
+-------------+-----------------+--------+---------------+----------------------------------
+           1 | Sucursal Norte  |    981 |     154571.74 | 887aecfc4c52265acdc4576a9ad61153
+           2 | Sucursal Centro |    618 |     101840.98 | b81f1db99b424f2966ef078804eef795
+           3 | Sucursal Sur    |    998 |     154697.09 | a51e2693f5596ebd130ecf10d947456c
+(3 rows)
+

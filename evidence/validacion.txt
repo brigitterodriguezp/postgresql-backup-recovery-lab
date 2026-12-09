@@ -1,0 +1,61 @@
+--- Conteos por tabla ---
+   tabla    | filas 
+------------+-------
+ sucursales |     3
+ productos  |    50
+ inventario |   150
+ ventas     |  3000
+(4 rows)
+
+--- Consulta crítica (comparar con la línea base) ---
+ sucursal_id |     nombre      | ventas | total_vendido |              huella              
+-------------+-----------------+--------+---------------+----------------------------------
+           1 | Sucursal Norte  |    980 |     154541.38 | ca7cfc947a35b02fdf0cc90ba88a47f8
+           2 | Sucursal Centro |   1022 |     167151.71 | 40d43cf78a293aa183d1c4de50082624
+           3 | Sucursal Sur    |    998 |     154697.09 | a51e2693f5596ebd130ecf10d947456c
+(3 rows)
+
+--- Claves y restricciones (p = PK, f = FK, u = UNIQUE, c = CHECK) ---
+   tabla    | contype | cantidad | validadas 
+------------+---------+----------+-----------
+ inventario | c       |        1 | t
+ inventario | f       |        2 | t
+ inventario | n       |        3 | t
+ inventario | p       |        1 | t
+ productos  | c       |        1 | t
+ productos  | n       |        4 | t
+ productos  | p       |        1 | t
+ productos  | u       |        1 | t
+ sucursales | n       |        2 | t
+ sucursales | p       |        1 | t
+ sucursales | u       |        1 | t
+ ventas     | c       |        2 | t
+ ventas     | f       |        2 | t
+ ventas     | n       |        6 | t
+ ventas     | p       |        1 | t
+(15 rows)
+
+--- Ventas huérfanas (debe ser 0) ---
+ ventas_huerfanas 
+------------------
+                0
+(1 row)
+
+--- Ventas del incidente presentes en la copia ---
+ filas_recuperables 
+--------------------
+                404
+(1 row)
+
+--- Venta posterior (debe ser 0: no está en el respaldo) ---
+ venta_posterior_en_copia 
+--------------------------
+                        0
+(1 row)
+
+--- Secuencia de identidad ---
+         secuencia          | max_venta_id 
+----------------------------+--------------
+ public.ventas_venta_id_seq |         3000
+(1 row)
+

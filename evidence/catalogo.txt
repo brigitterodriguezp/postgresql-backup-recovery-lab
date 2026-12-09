@@ -1,0 +1,36 @@
+;
+; Archive created at 2026-12-08 23:10:17 -05
+;     dbname: lab_respaldo
+;     TOC Entries: 25
+;     Compression: gzip
+;     Dump Version: 1.16-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 18.7 (Debian 18.7-1.pgdg13+5)
+;     Dumped by pg_dump version: 18.7 (Debian 18.7-1.pgdg13+5)
+;
+;
+; Selected TOC Entries:
+;
+223; 1259 16911 TABLE public inventario curso_admin
+222; 1259 16897 TABLE public productos curso_admin
+221; 1259 16886 TABLE public sucursales curso_admin
+225; 1259 16931 TABLE public ventas curso_admin
+224; 1259 16930 SEQUENCE public ventas_venta_id_seq curso_admin
+3474; 0 16911 TABLE DATA public inventario curso_admin
+3473; 0 16897 TABLE DATA public productos curso_admin
+3472; 0 16886 TABLE DATA public sucursales curso_admin
+3476; 0 16931 TABLE DATA public ventas curso_admin
+3483; 0 0 SEQUENCE SET public ventas_venta_id_seq curso_admin
+3317; 2606 16919 CONSTRAINT public inventario inventario_pkey curso_admin
+3313; 2606 16908 CONSTRAINT public productos productos_pkey curso_admin
+3315; 2606 16910 CONSTRAINT public productos productos_sku_key curso_admin
+3309; 2606 16896 CONSTRAINT public sucursales sucursales_nombre_key curso_admin
+3311; 2606 16894 CONSTRAINT public sucursales sucursales_pkey curso_admin
+3319; 2606 16944 CONSTRAINT public ventas ventas_pkey curso_admin
+3320; 1259 16955 INDEX public ventas_sucursal_id_vendido_en_idx curso_admin
+3321; 2606 16925 FK CONSTRAINT public inventario inventario_producto_id_fkey curso_admin
+3322; 2606 16920 FK CONSTRAINT public inventario inventario_sucursal_id_fkey curso_admin
+3323; 2606 16950 FK CONSTRAINT public ventas ventas_producto_id_fkey curso_admin
+3324; 2606 16945 FK CONSTRAINT public ventas ventas_sucursal_id_fkey curso_admin

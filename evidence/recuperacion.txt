@@ -1,0 +1,46 @@
+Inicio (recuperacion): 2026-12-08 23:10:25 -05
+Timing is on.
+     inicio_recuperacion      
+------------------------------
+ 2026-12-08 23:10:26.05209-05
+(1 row)
+
+Time: 1.188 ms
+BEGIN
+Time: 0.251 ms
+CREATE TABLE
+Time: 4.568 ms
+CREATE TABLE
+Time: 1.852 ms
+COPY 404
+Time: 7.154 ms
+COPY 404
+Time: 4.250 ms
+Time: 2.767 ms
+1) faltantes = 404
+Time: 0.969 ms
+2) diferencias_con_linea_base = 0
+Time: 1.132 ms
+3) duplicados = 0
+Time: 0.425 ms
+   ids en la línea base (esperadas) = 404
+INSERT 0 404
+Time: 16.198 ms
+4) filas insertadas (INSERT 0 n) = 404
+Time: 1.080 ms
+5) ventas_sucursal_2_recuperadas = 404
+Time: 0.581 ms
+5) venta_posterior_presente = 1
+Time: 3.041 ms
+5) huella sucursal 2 = línea base: t
+Time: 0.431 ms
+DECISIÓN: COMMIT (todas las comprobaciones coinciden)
+COMMIT
+Time: 32.488 ms
+       fin_recuperacion       
+------------------------------
+ 2026-12-08 23:10:26.13785-05
+(1 row)
+
+Time: 0.469 ms
+Fin (recuperacion): 2026-12-08 23:10:26 -05 | Duración (s): 0.206 | Código de salida: 0

@@ -1,0 +1,42 @@
+Timing is on.
+      inicio_recuperacion      
+-------------------------------
+ 2026-12-08 23:10:32.328638-05
+(1 row)
+
+Time: 1.086 ms
+BEGIN
+Time: 0.394 ms
+CREATE TABLE
+Time: 3.989 ms
+CREATE TABLE
+Time: 2.364 ms
+COPY 404
+Time: 6.450 ms
+COPY 404
+Time: 4.747 ms
+Time: 4.028 ms
+1) faltantes = 0
+Time: 0.980 ms
+2) diferencias_con_linea_base = 0
+Time: 1.291 ms
+3) duplicados = 404
+Time: 0.499 ms
+   ids en la línea base (esperadas) = 404
+INSERT 0 0
+Time: 3.027 ms
+4) filas insertadas (INSERT 0 n) = 0
+Time: 1.232 ms
+5) ventas_sucursal_2_recuperadas = 404
+Time: 0.646 ms
+5) venta_posterior_presente = 1
+Time: 0.483 ms
+DECISIÓN: ROLLBACK (al menos una comprobación no coincide)
+ROLLBACK
+Time: 1.143 ms
+       fin_recuperacion        
+-------------------------------
+ 2026-12-08 23:10:32.369346-05
+(1 row)
+
+Time: 0.440 ms

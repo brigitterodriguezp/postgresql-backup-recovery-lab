@@ -1,0 +1,27 @@
+      inicio_verificacion      
+-------------------------------
+ 2026-12-08 23:10:26.820469-05
+(1 row)
+
+ sucursal_id |     nombre      | ventas | total_vendido |              huella              
+-------------+-----------------+--------+---------------+----------------------------------
+           1 | Sucursal Norte  |    981 |     154571.74 | 887aecfc4c52265acdc4576a9ad61153
+           2 | Sucursal Centro |   1022 |     167151.71 | 40d43cf78a293aa183d1c4de50082624
+           3 | Sucursal Sur    |    998 |     154697.09 | a51e2693f5596ebd130ecf10d947456c
+(3 rows)
+
+ venta_posterior_presente 
+--------------------------
+                        1
+(1 row)
+
+ ventas_huerfanas 
+------------------
+                0
+(1 row)
+
+       fin_verificacion        
+-------------------------------
+ 2026-12-08 23:10:26.865485-05
+(1 row)
+

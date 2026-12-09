@@ -1,0 +1,17 @@
+      momento_linea_base       |       zona        
+-------------------------------+-------------------
+ 2026-12-08 23:10:15.683736-05 | America/Guayaquil
+(1 row)
+
+ sucursal_id |     nombre      | ventas | total_vendido |              huella              
+-------------+-----------------+--------+---------------+----------------------------------
+           1 | Sucursal Norte  |    980 |     154541.38 | ca7cfc947a35b02fdf0cc90ba88a47f8
+           2 | Sucursal Centro |   1022 |     167151.71 | 40d43cf78a293aa183d1c4de50082624
+           3 | Sucursal Sur    |    998 |     154697.09 | a51e2693f5596ebd130ecf10d947456c
+(3 rows)
+
+ filas_a_borrar | primer_id | ultimo_id | total_a_borrar 
+----------------+-----------+-----------+----------------
+            404 |      1873 |      3000 |       65310.73
+(1 row)
+
