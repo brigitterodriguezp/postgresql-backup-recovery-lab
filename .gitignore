@@ -1,0 +1,6 @@
+.env
+work/
+*.dump
+*.backup
+.pgpass
+ventas_restauradas.csv
